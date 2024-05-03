@@ -1,10 +1,10 @@
+# SPREAD, Spatiotemporal Pathogen Relationships and Epidemiological Analysis Dashboard
+
 <p align="center">
 <br>
 <img src="https://github.com/genpat-it/spread/assets/87088754/547ff60b-04ec-4fa3-85b6-5f07f55402a6" width="340">
 <br>
 </p>
-
-# SPREAD, Spatiotemporal Pathogen Relationships and Epidemiological Analysis Dashboard
 
 The project is based on [GrapeTree](https://github.com/achtman-lab/GrapeTree), a fully interactive, tree visualization program within EnteroBase, which supports facile manipulations of both tree layout and metadata. Please see more info [here](https://enterobase.readthedocs.io/en/latest/grapetree/grapetree-about.html).
 
