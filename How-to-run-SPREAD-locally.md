@@ -115,22 +115,7 @@ Reportree_MST-7x1.0_cluster_887
 
 Once the zooms folders are moved as shown, it is necessary to specify some parameters, and this can be done in two ways.
 
-#### 1. All information needed are in the metatada file
-
-There are 2 parameters to specify: `zooms`, which is mandatory, and `zooms_prefix`, which is optional.
-
-* `zooms` parameter can have one of the following syntax:
-  - `zooms=category,sample%20of%20interest@5,7`: the code will find in the general metadata file the clusters for the samples marked as sample of interest for the indicated thresholds.
-  - `zooms=category,sample%20of%20interest@all`: the code will find in the general metadata file the clusters for the samples marked as sample of interest for all thresholds.
-  - `zooms=@7,21`: The code will use `category` and `sample of interest` by default to find clusters in the general metadata file for the indicated thresholds.
-  - `zooms=all`: The code will use `category` and `sample of interest` by default to find clusters in the general metadata file for all thresholds.
-
-> **Please note.** As permitted by ReporTree, different thresholds can be separated by commas (e.g., @5,8,16), but you can also define ranges by specifying them with a hyphen to separate the minimum and maximum (e.g., @5,8,10-20).
-
-* `zooms_prefix` should define a prefix used for files and folders. This is optional, by default application take it from the `.nwk` file name.
-  - `zooms_prefix=zoom` indicates that folder names and file names start with `zoom_`.
-
-#### 2. Provide an index
+### 1. By providing an index
 
 At the same level as the zoom folders, alternatively, it's possible to insert a .txt file (for example `zooms.txt`) containing a simple list of `prefix_threshold-name_cluster-name` for each zoom folder in the full tree root. By using this index, it is possible to cover a second use case, that of closest zooms, and it is also possible to indicate elements in the list composed as follows: `prefix_sample-name_closest-name`. To give a more concrete example:
 
@@ -151,3 +136,18 @@ then add in the URL one of the following parameters:
 * `zooms_list=@zooms.txt` or `zooms_list=zooms.txt`: the code will use `category` and `sample of interest` by default to find clusters in the general metadata file for zooms indicated by `zooms.txt` file.
 
 > **Please note.** The `prefix` should match the name of the `.nwk` file.
+
+### 2. All information needed are in the metatada file
+
+There are 2 parameters to specify: `zooms`, which is mandatory, and `zooms_prefix`, which is optional.
+
+* `zooms` parameter can have one of the following syntax:
+  - `zooms=category,sample%20of%20interest@5,7`: the code will find in the general metadata file the clusters for the samples marked as sample of interest for the indicated thresholds.
+  - `zooms=category,sample%20of%20interest@all`: the code will find in the general metadata file the clusters for the samples marked as sample of interest for all thresholds.
+  - `zooms=@7,21`: The code will use `category` and `sample of interest` by default to find clusters in the general metadata file for the indicated thresholds.
+  - `zooms=all`: The code will use `category` and `sample of interest` by default to find clusters in the general metadata file for all thresholds.
+
+> **Please note.** As permitted by ReporTree, different thresholds can be separated by commas (e.g., @5,8,16), but you can also define ranges by specifying them with a hyphen to separate the minimum and maximum (e.g., @5,8,10-20).
+
+* `zooms_prefix` should define a prefix used for files and folders. This is optional, by default application take it from the `.nwk` file name.
+  - `zooms_prefix=zoom` indicates that folder names and file names start with `zoom_`.
