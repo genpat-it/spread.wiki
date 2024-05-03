@@ -16,24 +16,23 @@ To start a web server, in terminal open the directory containing your static web
 
 # Run SPREAD locally
 
-Download the .zip of the code from this repository, then unzip on a directory `DIR_SPREAD` (for example: `/tmp/spread`).
-
-**Source files in place**
-
-Produce your newick (`tree.nwk`) and metadata (`meta.tsv`) files and copy them inside `DIR_SPREAD`, then on terminal:
-
-`live-server DIR_SPREAD`
-
-Now you will be able to load data by url in your web browser, for example:
+Download the .zip of the code from this repository, then unzip on a directory `DIR_SPREAD` (for example: `/tmp/spread`) and run in terminal:
 
 ```
-http://localhost:8080?tree=tree.nwk&metadata=metadata.tsv
+live-server DIR_SPREAD
+```
+Now you will be able to open the application in your web browser by reach following url
+
+```
+http://127.0.0.1:8080
 ```
 
-In the project you will find a `datasets` folder with some example data to load, you can use url to see them as well:
+## Load data by url
+
+Produce your newick (`tree.nwk`) and metadata (`meta.tsv`) files and copy them inside `DIR_SPREAD`, then on your web browser:
 
 ```
-http://localhost:8080?tree=/datasets/test/tree.nwk&metadata=/datasets/test/metadata.tsv&geo=/datasets/test/points.geojson
+http://127.0.0.1:8080?tree=tree.nwk&metadata=metadata.tsv
 ```
 
 ## Load geoJSON or cooridates data
@@ -49,18 +48,16 @@ Alternatively you can integrate in `metadata.tsv` longitute and latitude values 
 Using our data example:
 
 ```
-http://localhost:8080?tree=/datasets/test/tree.nwk&metadata=/datasets/test/metadata.tsv&longitude=x&latitude=y
+http://127.0.0.1:8080?tree=/datasets/test/tree.nwk&metadata=/datasets/test/metadata.tsv&longitude=x&latitude=y
 ```
 
 > **Important**
 >
-> If you use `longitude` and `latitude` to name coordinates in the `.tsv` file, there is no need to pass them as query string parameters, so simply use:
+> If you use `longitude` and `latitude` to name coordinates in the `.tsv` file, there is no need to pass them as query string parameters, so simply use: `&metadata=metadata.tsv`
 
-`&metadata=metadata.tsv`
+## Upload files
 
-## Load files
-
-The can also directly upload files by dragging them over the tree, over the initial droppable area or using load buttons provided in the UI. In this case you don't neet to user parameters in the url. You can drag or load a `.nwk` file followed by a `.tsv` file containing metadata and optionally a `.geojson` file containing geo-saptial information.
+It is possible also directly upload files by dragging them over the tree, over the initial droppable area or using load buttons provided in the UI. In this case you don't need to use parameters in the url. You can drag or load a `.nwk` file followed by a `.tsv` file containing metadata and optionally a `.geojson` file containing geo-spatial information.
 
 > **Important**
 >
