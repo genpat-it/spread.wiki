@@ -8,19 +8,24 @@ To run the project locally you need to set a web server, **node packages http-se
 
 Now you will be able to install `live-server` globally on your machine using the node package manager `npm` command line tool, this will allow you to run a web server from anywhere on your computer.
 
-`npm install live-server -g`
+```
+npm install live-server -g
+```
 
 To start a web server, in terminal open the directory containing your static web files and start the server with the following command:
 
-`live-server`
+```
+live-server
+```
 
 # Run SPREAD locally
 
-Download the .zip of the code from this repository, then unzip on a directory `DIR_SPREAD` (for example: `/tmp/spread`) and run in terminal:
+Download code from this repository on a directory `DIR_SPREAD` (for example: `/tmp/spread`) and run in terminal:
 
 ```
 live-server DIR_SPREAD
 ```
+
 Now you will be able to open the application in your web browser by reach following url
 
 ```
