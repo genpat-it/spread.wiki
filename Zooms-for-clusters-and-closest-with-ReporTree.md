@@ -5,7 +5,7 @@ In this context, it's possible to indicate to SPREAD the presence of available z
 > **Please note.**
 > Here, we describe how to set up and place the needed newick and metadata files for zooms. However, if you produce these files directly with ReporTree, the structure, composition, and positions are already correct.
 
-### Metadata columns and data
+# Metadata columns and data
 
 Here the minimum metadata mandatory schema:
 
