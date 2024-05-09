@@ -39,6 +39,8 @@ Reportree_MST-7x1.0_cluster_887
 
 Once the zooms folders are moved as shown, it is necessary to specify some parameters, and this can be done in two ways.
 
+* Please read how to [Load data](https://github.com/genpat-it/spread/wiki/Load-data) in SPREAD before proceeding
+
 ## 1. Provide an index
 
 At the same level as the zoom folders, alternatively, it's possible to insert a .txt file (for example `zooms.txt`) containing a simple list of `prefix_threshold-name_cluster-name` for each zoom folder in the full tree root. By using this index, it is possible to cover a second use case, that of closest zooms, and it is also possible to indicate elements in the list composed as follows: `prefix_sample-name_closest-name`. To give a more concrete example:
