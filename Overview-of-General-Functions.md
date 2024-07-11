@@ -32,7 +32,7 @@ Under this category you can find options to change the node's appearance or disp
 * **Highlight Label:** use the text box to provide a search term for the labels to highlight the corresponding nodes. Supports Regular Expressions.
 * **Individual segments:** use the switch to turn each node into a pie chart showing the breakdown of the members contained in it. The breakdown is based on the category used for the Colour by settings.
 
-## Node size
+## Node size
 
 * **Node Size (%):** the overall node size can be increased or decreased with the *Node Size (%)* option, either by using the slider or through the box.
 * **Kurtosis (%):** by default the area of the nodes correlate with the members in them. Using the *Kurtosis (%)* section's slider or box, the node's size can be increased or decreased based on the distribution's kurtosis of the nodes. By increasing this value, you raise the percentage by which the node size grows per member in the node, thus nodes with a larger number of members will have a larger area and will stick out more.
