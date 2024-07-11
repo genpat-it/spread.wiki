@@ -55,7 +55,7 @@ The settings in this section will allow you to render the branches in different 
 * **Hide:** makes long branches transparent. Even though the branches are not displayed, it's still possible to interact with them.
 * **Shorten:** branches longer than the specified cutoff will be cropped back to the specified cutoff. The branches will appear as dashed lines to indicate those that are affected.
 
-## Rendering
+## Rendering
 
 This section contains *Rendering Layout* options, which control how nodes are positioned in the tree. Two modes are available: *Static* and *Dynamic*.
 
