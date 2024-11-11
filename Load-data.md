@@ -26,6 +26,8 @@ http://127.0.0.1:8080?tree=/datasets/test/tree.nwk&metadata=/datasets/test/metad
 >
 > If you use `longitude` and `latitude` to name coordinates in the `.tsv` file, there is no need to pass them as query string parameters, so simply use: `&metadata=metadata.tsv`
 
+> Please note that for the longitude and latitude values, decimal points should be used as separators instead of commas.
+
 # Upload files
 
 It is possible also directly upload files by dragging them over the tree, over the initial droppable area or using load buttons provided in the UI. In this case you don't need to use parameters in the url. You can drag or load a `.nwk` file followed by a `.tsv` file containing metadata and optionally a `.geojson` file containing geo-spatial information.
