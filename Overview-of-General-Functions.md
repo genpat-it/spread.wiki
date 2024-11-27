@@ -105,6 +105,14 @@ In the following video, you will find a possible use case.
 
 [Watch video](https://cohesive.izs.it/wiki/user/Dashboards/SPREAD/2023-08-04-grapetree-video.mp4)
 
+# Macros
+
+The Macros component can be accessed via the `fast-forward` icon located at the top-right corner of the application. This section provides a growing collection of action sequences (macros), which can be searched and categorized by tags.
+
+The component allows you to search for macros, and by using specific keys (`title:`, `tag:`, `desc:`), you can narrow your search to focus on specific elements.
+
+If you have suggestions for new macros, we warmly welcome your input! Please contact us at bionformatica@izs.it.
+
 # Tree
 
 This is, of course, the main component and, therefore, always visible. It displays the tree visualization of the data and is fully interactive. You can interact with this component directly, through the context menu, or through all the other components.
