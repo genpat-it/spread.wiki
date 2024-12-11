@@ -2,7 +2,7 @@
 
 ```bash
 docker pull ghcr.io/genpat-it/spread:latest
-docker run -d -p 3000:80 --name spread ghcr.io/genpat-it/spread:latest
+docker run -d -p 3000:8080 --name spread ghcr.io/genpat-it/spread:latest
 ```
 You can surf the spread instance by visiting `http://<IP_ADDRESS_OR_HOSTNAME>:3000`  in your web browser.
 
