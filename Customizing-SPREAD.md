@@ -1,6 +1,6 @@
-SPREAD allows you to customize some elements of its appearance such as colors, fonts, header elements (logo and title), and footer content.
+SPREAD allows you to customize some elements of its appearance such as colors, fonts, header elements (logo and title), and footer content. It is also possible to set SPREAD to **read-only** mode.
 
-# Quick start
+# Quick start with themes
 
 Clone the `themes/default`, folder and name the new folder with your theme name, for example `themes/mytheme`.
 
@@ -63,6 +63,8 @@ Start customizing your SPREAD!
 
 # Customize SPREAD
 
+## Appearance
+
 To customize the appearance of SPREAD, you can do it in two ways: by editing the files in `themes/default` or by making a copy of the folder and overriding the elements you want to customize. Then, you will need to modify a configuration object located inside the `app.json` file.
 
 Let's refer to the configuration object and look in detail at the elements that make up a SPREAD theme:
@@ -97,25 +99,25 @@ The `active` key must be set to `true` to indicate to SPREAD which is the active
 
 The value of the `name` key **must** correspond to the name of the relative theme folder present in `themes/`.
 
-## Logo
+### Logo
 
 The value of the `logo` key defines the path relative to the theme for the logo to be used in the top bar of the UI.
 
-## Title
+### Title
 
 The `title` value defines the title present in the UI's top bar, currently localizations for Italian and English are managed and reflect the languages currently available (if you want to add a new language, please refer to the [Available Languages and Translations](https://github.com/genpat-it/spread/wiki/5.-Available-Languages-and-Translations) section of this wiki).
 
-## Favicon
+### Favicon
 
 The `favicon` value is used to define the path relative to the theme for the favorite icon.
 
-## Color Palette and Fonts
+### Color Palette and Fonts
 
 The `vars` value, if present, defines the relative path for the CSS file that manages the general colors and fonts of the application.
 
 > If you decide to overwrite this file, it's important not to delete the defined variables, but only edit their value where necessary.
 
-## Header and Footer
+### Header and Footer
 
 At the moment, it is possible to customize some elements present in the `header` and `footer`, both in terms of content through the `html` modules and their appearance through the related `css`. The values correspond to the relative paths to the theme for the files to use.
 
@@ -145,3 +147,13 @@ The footer is visible by clicking on the 'i' icon at the top right of the top ba
 As with the header, it is possible to use a custom style for the module.
 
 > **Note** Through the `app.json` file, it is possible to modify information related to `copyright`, the placeholder `{__YEAR__}` will be automatically replaced by a JavaScript function present in `js/app.js`
+
+## Read-only mode
+
+It is also possible to set SPREAD to **read-only** mode by changing the `read_only` parameter in `app.json` to `true`. This configuration will affect the following elements:
+
+* Download and load menu buttons
+* Edit functionalities on the metadata component
+* Disallowing text selection from the metadata component
+
+> **Please note:** Read-only mode hides download buttons and limits edit functions at the **UI level only**.
