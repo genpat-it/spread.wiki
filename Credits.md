@@ -17,4 +17,4 @@
 
 # Icons
 
-* [https://iconic.app/](https://iconic.app/)
+* [https://tabler.io/icons](https://tabler.io/icons)
