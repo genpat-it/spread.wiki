@@ -105,7 +105,7 @@ The value of the `logo` key defines the path relative to the theme for the logo 
 
 ### Title
 
-The `title` value defines the title present in the UI's top bar, currently localizations for Italian and English are managed and reflect the languages currently available (if you want to add a new language, please refer to the [Available Languages and Translations](https://github.com/genpat-it/spread/wiki/5.-Available-Languages-and-Translations) section of this wiki).
+The `title` value defines the title present in the UI's top bar, localizations follow the languages currently available, English, French and Italian, and a `default` value can be added as a fallback (if you want to add a new language, please refer to the [Languages and Translations](https://github.com/genpat-it/spread/wiki/Languages-and-Translations) section of this wiki).
 
 ### Favicon
 
@@ -116,6 +116,30 @@ The `favicon` value is used to define the path relative to the theme for the fav
 The `vars` value, if present, defines the relative path for the CSS file that manages the general colors and fonts of the application.
 
 > If you decide to overwrite this file, it's important not to delete the defined variables, but only edit their value where necessary.
+
+### Dark Mode
+
+The `dark_vars` value, if present, defines the relative path for the CSS file with the colours of the dark mode, and shows the button to switch between light and dark mode in the top bar. Without it the theme is always light and the button is hidden.
+
+```json
+"vars" : "css/vars.css",
+"dark_vars" : "css/vars-dark.css",
+```
+
+The file redefines the variables of `vars` for `:root[data-theme="dark"]`; the default theme uses `css/vars-dark.css`:
+
+```css
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0D1219;
+  --surface: #19212D;
+  --text: #D5DEEA;
+  --main: #4D9BF0;
+  ...
+}
+```
+
+Keep `--page` darker than `--surface`, so the cards stand out from the page. Without a choice of the user, SPREAD follows the light or dark mode of the system or of the browser; the choice made with the button is kept in the browser. More details are in `themes/README.md` of the repository.
 
 ### Header and Footer
 
@@ -157,3 +181,24 @@ It is also possible to set SPREAD to **read-only** mode by changing the `read_on
 * Disallowing text selection from the metadata component
 
 > **Please note:** Read-only mode hides download buttons and limits edit functions at the **UI level only**.
+
+## Optional features
+
+Some features are switched on in `app.json`, and are off when their block is missing:
+
+* **Assistant (alpha)**: shows the assistant card and its toggle in the components bar.
+
+```json
+"assistant" : {
+  "enabled" : true
+}
+```
+
+* **Localized metadata**: looks up the translated variants of the metadata files, see [Load data](https://github.com/genpat-it/spread/wiki/Load-data#localized-metadata).
+
+```json
+"metadata_localization" : {
+  "enabled" : true,
+  "technical_columns" : { ... }
+}
+```

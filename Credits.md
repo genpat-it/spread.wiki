@@ -11,10 +11,6 @@
 
 * [https://github.com/ag-grid/ag-grid](https://github.com/ag-grid/ag-grid)
 
-# Legend
-
-* [https://github.com/bgrins/spectrum](https://github.com/bgrins/spectrum)
-
 # Icons
 
 * [https://tabler.io/icons](https://tabler.io/icons)

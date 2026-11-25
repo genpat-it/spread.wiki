@@ -77,3 +77,21 @@ There are 2 parameters to specify: `zooms`, which is mandatory, and `zooms_prefi
 
 * `zooms_prefix` should define a prefix used for files and folders. This is optional, by default application take it from the `.nwk` file name.
   - `zooms_prefix=zoom` indicates that folder names and file names start with `zoom_`.
+
+# Save zooms with the session
+
+When zooms are available, the SPREAD session can be saved together with the files of its zooms, as a `.zip` file, from the **Save SPREAD session with zooms** option of the save window:
+
+```
+spread1234567890.zip
+  |__ spread.json
+  |__ zooms.txt
+  |__ Reportree_MST-7x1.0_cluster_335
+        |__ MST-7x1.0_cluster_335.nwk
+        |__ MST-7x1.0_cluster_335_metadata_w_partitions.tsv
+  ...
+```
+
+The `.zip` file, or the folder obtained by unzipping it, can be loaded by dragging it or with the load buttons, without parameters in the url: zooms are read from the file itself.
+
+> **Please note.** Zooms that cannot be downloaded while saving are skipped and listed at the end, with the reason. If no zoom can be downloaded, no `.zip` file is saved. Zooms loaded from a `.zip` file or from a folder cannot be opened in a new tab.
